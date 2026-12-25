@@ -50,9 +50,8 @@
 <p>涵盖本科毕业设计与单片机底层硬件实践，后续将陆续整理开源。</p>
 <ul>
 <li><strong>水族养殖环境监控系统（毕业设计）</strong>：基于 NB-IoT 的远程环境监测方案</li>
-<li><strong>STC8 传感器采集系统设计</strong>：多路传感器信号采集与硬件电路实现</li>
 </ul>
-<p><code>C</code> &nbsp;<code>STC8</code> &nbsp;<code>NB-IoT</code> &nbsp;<code>Altium Designer</code></p>
+<p><code>C</code> &nbsp;<code>STM32</code> &nbsp;<code>NB-IoT</code> &nbsp;<code>EasyEDA Pro</code></p>
 </td>
 </tr>
 <tr>
