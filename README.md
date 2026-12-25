@@ -55,6 +55,18 @@
 <p><code>C</code> &nbsp;<code>STC8</code> &nbsp;<code>NB-IoT</code> &nbsp;<code>Altium Designer</code></p>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<p><strong><a href="https://github.com/Nide2003/stm8-sensor-acquisition-system">stm8-sensor-acquisition-system</a></strong><br />
+<sub>STM8 传感器采集系统 · 原理图与 PCB 设计</sub></p>
+<p>基于 STM8 单片机的传感器采集系统设计，使用 EasyEDA Pro 完成原理图与 PCB 绘制。</p>
+<ul>
+<li>EasyEDA Pro 原理图工程（Schematic1.epro2）</li>
+<li>PCB 版图工程（PCB.epro2）</li>
+</ul>
+<p><code>STM8</code> &nbsp;<code>EasyEDA Pro</code> &nbsp;<code>传感器采集</code></p>
+</td>
+</tr>
 </table><br />技术规格领域工具与平台编程语言嵌入式与硬件桌面与工程化EDA 与仿真<br />GitHub 概览<div align="center"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Nide2003&show_icons=true&hide_border=true&title_color=F5F5F7&icon_color=2997FF&text_color=A1A1A6&bg_color=00000000" />
 <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Nide2003&show_icons=true&hide_border=true&title_color=1D1D1F&icon_color=0071E3&text_color=6E6E73&bg_color=00000000" />
