@@ -1,51 +1,67 @@
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=600&size=26&pause=1000&color=4E7282&center=true&vCenter=true&width=600&lines=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF%E9%99%88%E5%A8%81%E6%95%B4;%E7%94%B5%E5%AD%90%E4%BF%A1%E6%81%AF%E5%B7%A5%E7%A8%8B+%C2%B7+2027+%E5%B1%8A%E6%9C%AC%E7%A7%91;%E5%B5%8C%E5%85%A5%E5%BC%8F%E4%B8%8E%E7%A1%AC%E4%BB%B6%E6%96%B9%E5%90%91" alt="typing" />
-
-**电子信息工程 · 2027 届本科 · 嵌入式与硬件方向**
-
-福建农林大学金山学院 · 福建福鼎
-
-</div>
-
-## 关于我
-
-- 电子信息工程（专升本）在读，预计 2027.06 毕业，目前主攻嵌入式与硬件方向。
-- 做过的事情：STC8 传感器采集系统设计、基于 ESP32-S3 的智能茶仓语音助手、基于 NB-IoT 的水族养殖环境监控毕业设计。
-- 习惯把课设和项目整理成可复现的仓库：原理图 / 源码 / 仿真文件 / 说明文档都放进去，方便自己复盘，也方便面试官直接看。
-
-## 技术栈
-
-<div align="left">
-
-![C](https://img.shields.io/badge/C-4e7282?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-4e7282?style=for-the-badge&logo=python&logoColor=white)
-![STM32](https://img.shields.io/badge/STM32-2f6f5e?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32--S3-2f6f5e?style=for-the-badge&logo=espressif&logoColor=white)
-![Altium Designer](https://img.shields.io/badge/Altium%20Designer-4e7282?style=for-the-badge&logo=altiumdesigner&logoColor=white)
-![LTspice](https://img.shields.io/badge/LTspice-555555?style=for-the-badge&logo=analogdevices&logoColor=white)
-![Git](https://img.shields.io/badge/Git-4e7282?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
-
-## 项目
-
-| 项目 | 简介 | 关键词 |
-| --- | --- | --- |
-| [xiaozhi-tea-warehouse](https://github.com/Nide2003/xiaozhi-tea-warehouse) | 基于开源项目 xiaozhi-esp32 二次开发的智能茶仓环境监测与语音助手：DHT11 / 光敏采集、OLED 环境看板、蜂鸣器报警、MCP 工具调用 | ESP32-S3 · ESP-IDF · DHT11 · OLED · MCP |
-| [Other-Course-Design-Assignment](https://github.com/Nide2003/Other-Course-Design-Assignment) | 课程设计合集：热释电红外人体检测 LTspice 仿真（两级放大 + 窗口比较 + RC 保持）、图书馆三层网络组网（Packet Tracer） | LTspice · 模拟电路仿真 · Cisco Packet Tracer |
-
-## GitHub 数据
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Nide2003&show_icons=true&hide_border=true&title_color=4e7282&icon_color=4e7282&text_color=555555&bg_color=ffffff" height="165" alt="stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nide2003&layout=compact&hide_border=true&title_color=4e7282&text_color=555555&bg_color=ffffff" height="165" alt="top langs" />
-
-</div>
-
----
-
-<div align="center">
-<sub>Keep it simple, keep it working.</sub>
-</div>
+<div align="center"><br /><picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=600&size=28&pause=1200&color=F5F5F7&center=true&vCenter=true&width=640&lines=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF%E9%99%88%E5%A8%81%E6%95%B4;%E5%B5%8C%E5%85%A5%E5%BC%8F+%C2%B7+%E7%A1%AC%E4%BB%B6%E7%94%B5%E8%B7%AF+%C2%B7+%E6%A1%8C%E9%9D%A2%E4%BA%A4%E4%BA%92;Keep+it+simple%2C+keep+it+working." />
+<source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=600&size=28&pause=1200&color=1D1D1F&center=true&vCenter=true&width=640&lines=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF%E9%99%88%E5%A8%81%E6%95%B4;%E5%B5%8C%E5%85%A5%E5%BC%8F+%C2%B7+%E7%A1%AC%E4%BB%B6%E7%94%B5%E8%B7%AF+%C2%B7+%E6%A1%8C%E9%9D%A2%E4%BA%A4%E4%BA%92;Keep+it+simple%2C+keep+it+working." />
+<img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=600&size=28&pause=1200&color=1D1D1F&center=true&vCenter=true&width=640&lines=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF%E9%99%88%E5%A8%81%E6%95%B4;%E5%B5%8C%E5%85%A5%E5%BC%8F+%C2%B7+%E7%A1%AC%E4%BB%B6%E7%94%B5%E8%B7%AF+%C2%B7+%E6%A1%8C%E9%9D%A2%E4%BA%A4%E4%BA%92;Keep+it+simple%2C+keep+it+working." alt="你好，我是陈威整" />
+</picture><p>
+<strong>电子信息工程 · 2027 届本科</strong><br />
+<sub>福建农林大学金山学院 · 福建福鼎 · 嵌入式与硬件方向</sub>
+</p><p>
+<a href="https://github.com/Nide2003"><img src="https://img.shields.io/badge/GitHub-Nide2003-1D1D1F?style=flat-square&logo=github&logoColor=F5F5F7" alt="GitHub" /></a>
+</p><br /></div>关于电子信息工程（专升本）在读，预计 2027.06 毕业，专注于嵌入式系统与硬件电路设计，同时也热衷于打磨高完成度的桌面端交互体验。从底层电路与单片机到上层桌面动效，注重工程落地与细节质感。习惯将项目整理为完整可复现仓库（原理图、源码、仿真文件与说明文档一并归档），便于复盘与技术交流。<br />精选项目<table>
+<tr>
+<td width="50%" valign="top">
+<p><strong><a href="https://github.com/Nide2003/Mybalcony">Mybalcony</a></strong><br />
+<sub>Windows 液态毛玻璃灵动岛 · 桌面交互</sub></p>
+<p>基于 <code>PySide6</code> 全自绘、无网页外壳的屏幕边缘灵动岛。使用 <code>numpy</code> 采样背景实现真折射与色散的液态玻璃效果，支持拖动拉丝吸附。</p>
+<ul>
+<li>媒体控制与三行滚动歌词（最小二乘拟合同步校正）、黑胶旋转封面</li>
+<li>iOS 风格控制中心、多端设备电量、行情/天气/剪贴板看板</li>
+<li>系统音频日语实时字幕识别与翻译（<code>sherpa-onnx</code>），支持 Anki 同步</li>
+<li>GitHub Actions 自动构建（PyInstaller + Inno Setup 安装包）</li>
+</ul>
+<p><code>Python</code> &nbsp;<code>PySide6</code> &nbsp;<code>numpy</code> &nbsp;<code>sherpa-onnx</code> &nbsp;<code>GitHub Actions</code></p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="https://github.com/Nide2003/xiaozhi-tea-warehouse">xiaozhi-tea-warehouse</a></strong><br />
+<sub>ESP32-S3 智能茶仓环境监测与语音助手 · 物联网</sub></p>
+<p>基于开源项目 <code>xiaozhi-esp32</code> 二次开发的智能茶仓终端，结合本地传感器监测与语音交互能力。</p>
+<ul>
+<li>集成 DHT11 温湿度与光敏传感器实时环境采集</li>
+<li>OLED 本地环境数据看板与蜂鸣器异常阈值报警</li>
+<li>支持 MCP 工具调用，打通硬件状态查询与语音控制</li>
+</ul>
+<p><code>C++</code> &nbsp;<code>ESP32-S3</code> &nbsp;<code>ESP-IDF</code> &nbsp;<code>OLED</code> &nbsp;<code>MCP</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<p><strong><a href="https://github.com/Nide2003/Other-Course-Design-Assignment">Other-Course-Design-Assignment</a></strong><br />
+<sub>模拟电路仿真与网络工程课设合集 · 硬件与网络</sub></p>
+<p>按可复现标准整理的课程设计归档，包含完整仿真工程、原理分析与配置文档。</p>
+<ul>
+<li>热释电红外人体检测 LTspice 仿真（两级放大 + 窗口比较 + RC 保持电路）</li>
+<li>图书馆三层网络组网拓扑与路由交换配置（Cisco Packet Tracer）</li>
+</ul>
+<p><code>LTspice</code> &nbsp;<code>模拟电路仿真</code> &nbsp;<code>Cisco Packet Tracer</code></p>
+</td>
+<td width="50%" valign="top">
+<p><strong>毕业设计与单片机实践</strong><br />
+<sub>NB-IoT 监控与多路传感器采集 · 整理中</sub></p>
+<p>涵盖本科毕业设计与单片机底层硬件实践，后续将陆续整理开源。</p>
+<ul>
+<li><strong>水族养殖环境监控系统（毕业设计）</strong>：基于 NB-IoT 的远程环境监测方案</li>
+<li><strong>STC8 传感器采集系统设计</strong>：多路传感器信号采集与硬件电路实现</li>
+</ul>
+<p><code>C</code> &nbsp;<code>STC8</code> &nbsp;<code>NB-IoT</code> &nbsp;<code>Altium Designer</code></p>
+</td>
+</tr>
+</table><br />技术规格领域工具与平台编程语言嵌入式与硬件桌面与工程化EDA 与仿真<br />GitHub 概览<div align="center"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Nide2003&show_icons=true&hide_border=true&title_color=F5F5F7&icon_color=2997FF&text_color=A1A1A6&bg_color=00000000" />
+<source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Nide2003&show_icons=true&hide_border=true&title_color=1D1D1F&icon_color=0071E3&text_color=6E6E73&bg_color=00000000" />
+<img src="https://github-readme-stats.vercel.app/api?username=Nide2003&show_icons=true&hide_border=true&title_color=1D1D1F&icon_color=0071E3&text_color=6E6E73&bg_color=00000000" height="165" alt="Nide2003 GitHub stats" />
+</picture>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Nide2003&layout=compact&hide_border=true&title_color=F5F5F7&text_color=A1A1A6&bg_color=00000000" />
+<source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Nide2003&layout=compact&hide_border=true&title_color=1D1D1F&text_color=6E6E73&bg_color=00000000" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nide2003&layout=compact&hide_border=true&title_color=1D1D1F&text_color=6E6E73&bg_color=00000000" height="165" alt="Nide2003 top languages" />
+</picture><br /><br /><sub>Keep it simple, keep it working.</sub></div>
